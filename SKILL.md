@@ -65,3 +65,22 @@ Topic: "Goku vs Saitama"
 - planner: poster first (comments), 25s video second (reach), series Day 1/10
 - skills build: real fan art, clean layout, caption asking for one word
 - result: debate in the comments, follow for Part 2
+## Video production spec (mandatory, no shortcuts)
+
+A video made with this system MUST have all of these. If any one is missing, it is not finished:
+
+1. **Voiceover** — a real spoken voice reading the script, loud and clear (about -14 LUFS). Never a silent video. Never text-only.
+2. **Real moving clips** — actual video footage, a new visual every 1-1.5 seconds. NEVER one photo with zoom/pan animation. NEVER a slideshow. If a clip does not move, replace it.
+3. **Hook in first 2 seconds** — most shocking line + strongest visual first, no intro, no title card opening.
+4. **Length 25-30 seconds**, script 65-80 words. Best fact by 5 seconds.
+5. **Captions** — 1-2 words at a time, huge bold white, key words yellow, screen center, synced to the voice.
+6. **Music** — copyright-free track, fresh every video, volume LOW under the voice. Sound effects on reveals and twists.
+7. **Quality check before delivery** — verify every clip actually moves, faces fully in frame, voice present on the whole video, captions spelled right. Fail = rebuild, do not deliver.
+
+## Poster spec
+
+1080x1350, full-bleed real artwork (never AI-generated pictures), huge character face, centered title on bottom gradient, one red keyword phrase, grey caps subline, brand marks.
+
+## Caption spec
+
+First line mirrors the poster title. Then the debate angle, then a comment question people can answer in one word. Picture credit line. Max 5 hashtags, brand tag last.
