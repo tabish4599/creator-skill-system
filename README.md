@@ -71,3 +71,13 @@ pages — your one tap is how other creators find this.
 ## Credit
 
 Created by [@tabishchoudhary_0](https://instagram.com/tabishchoudhary_0) on Instagram.
+
+## Setup
+
+Works in Claude Code, OpenCode, Cursor, Gemini CLI, and any agent that
+reads a markdown skill. Step-by-step guide: `docs/setup-guide.md`.
+
+## Sponsor
+
+Want to sponsor this project or work together?
+DM on Instagram: [@tabishchoudhary_0](https://instagram.com/tabishchoudhary_0)
