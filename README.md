@@ -72,6 +72,44 @@ pages — your one tap is how other creators find this.
 
 Created by [@tabishchoudhary_0](https://instagram.com/tabishchoudhary_0) on Instagram.
 
+
+## What this skill can do for you
+
+If you create content, this system covers your whole day:
+
+- **Posters and thumbnails** — debate posters, VS posters, question posts,
+  clean layouts that people actually comment on
+- **Short videos** — 25-second videos with a hook in the first 2 seconds,
+  word-by-word captions, real clips, music kept low under the voice
+- **Captions that get comments** — one-word answers, pinned-comment games,
+  series hooks that turn viewers into followers
+- **SEO packs** — title, description and tags, separate and copy-paste ready
+- **Research** — what is viral today, which debates are live, fact-checks
+  before you post anything as news
+- **Memes** — analyze the joke, rebuild it original, clean layout, source credited
+- **Page growth** — why views are not converting, which format wins on which
+  platform, when to post photo vs video vs carousel
+- **Design work** — logos, banners, brand kits, photo cleanup, mockups
+- **Writing** — scripts, hooks, ad copy, product descriptions
+- **Automation** — daily pipelines that prepare posts while you sleep,
+  approval before anything goes live
+- **Coding help** — planning, reviewing, fixing builds, security checks
+  through the specialist agents
+
+You give one topic. The system gives back finished work, ready to approve.
+
+
+## Samples
+
+Real output from this system, not mockups:
+
+![Debate poster](samples/poster-goku-vs-saitama.jpg)
+![News poster](samples/poster-naruto.jpg)
+![Clean meme layout](samples/meme-clean-layout.jpg)
+
+Short videos come out the same way: 25-30 seconds, hook first,
+word-by-word captions, real clips, voice clear over low music.
+
 ## Setup
 
 Works in Claude Code, OpenCode, Cursor, Gemini CLI, and any agent that
