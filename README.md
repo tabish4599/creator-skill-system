@@ -67,3 +67,7 @@ Built on a phone, mostly at night.
 If this saves you even one hour a week, tap the star button at the top.
 Stars are how GitHub decides what shows up in people's feeds and trending
 pages — your one tap is how other creators find this.
+
+## Credit
+
+Created by [@tabishchoudhary_0](https://instagram.com/tabishchoudhary_0) on Instagram.
